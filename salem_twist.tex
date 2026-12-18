@@ -22,13 +22,13 @@
 \newcommand{\ip}[2]{\langle #1,#2\rangle}
 \newcommand{\Op}{\mathrm{O}^+(\Lambda)}
 \newcommand{\thisrepo}{https://github.com/elezior/salem-twist}
-\newcommand{\thisdoi}{doi:10.5281/zenodo.25377801}
+\newcommand{\thisdoi}{doi:10.5281/zenodo.25377800}
 
 \title[Exponent two, reflections and the twist of a pair]{Salem's construction with exponent two:\\
 reflections and the twist of a pair}
 \author{Timothy Alec Salem}
 \address{Independent researcher}
-\date{18 December 2026}
+\date{18 December 2026 (version 2)}
 \subjclass[2020]{11R06, 11H56, 20F55, 51F15}
 \keywords{Salem numbers, Pisot numbers, Salem's construction, Lehmer's problem, Lorentzian lattices, reflection
 groups, Coxeter groups}
@@ -49,7 +49,7 @@ carry the negative square, then $\tau^d\ge\lam$, by theorems of McMullen on Coxe
 when $d\le18$, and when $d\le32$ by the classification of the graphs with largest eigenvalue at most
 $\sqrt{2+\sqrt5}$. (2) If one reflection together with $\sigma$ already gives a hyperbolic isometry, the theorem
 on circulant polynomials without positive coefficients applies and $\tau\ge\lam$. For each of the $576$ pairs
-$(P,2)$ with $\tau\le1.3$ we computed such a word: in $528$ cases $\sigma$ has finite order, among them the $10$
+$(P,2)$ with $1.015\le\tau\le1.3$ we computed such a word: in $528$ cases $\sigma$ has finite order, among them the $10$
 pairs with mass less than $\frac12$ at $1$, which were outside the earlier methods; and every one of the $576$
 pairs satisfies the hypotheses of (1) with $d\le18$, or those of (2), or those of an earlier theorem. We also
 prove a termwise comparison between the coefficients of a pair and of the pairs obtained by deleting
@@ -94,22 +94,25 @@ $g$ is \emph{hyperbolic} if $\lambda(g)>1$, and then it translates a geodesic of
 $\log\lambda(g)$.
 
 \begin{theorem}[folding]\label{thm:fold}
-Let $g\in\Op$ be hyperbolic. There are a chamber $C$ whose closure meets the axis of $g$, roots
+Let $g\in\Op$ be hyperbolic and let $C$ be a chamber whose closure meets the axis of $g$. There are roots
 $\rho_1,\dots,\rho_k$ $(k\ge0)$ of walls of $C$, negative on $C$, and $\sigma\in\operatorname{Stab}(C)$ such that
 \[
 g=s_{\rho_1}s_{\rho_2}\cdots s_{\rho_k}\,\sigma ,
 \]
-and such that, for every $n\ge1$, every sub-word of
+where $k$ is the number of the mirrors which separate $C$ from $gC$, and such that, for every $n\ge1$, every
+sub-word of
 \begin{equation}\label{eq:power}
 g^n=\prod_{i=0}^{n-1}\bigl(s_{\sigma^i\rho_1}\cdots s_{\sigma^i\rho_k}\bigr)\cdot\sigma^n
 \end{equation}
 has spectral radius at most $\lambda(g)^n$. Here a sub-word is obtained by deleting some of the $nk$
 reflections, the others and $\sigma^n$ being kept in their order. In particular $\lambda(\sigma)\le\lambda(g)$
-and $\lambda(s_{\rho_j}\sigma)\le\lambda(g)$ for each $j$.
+and $\lambda(s_{\rho_j}\sigma)\le\lambda(g)$ for each $j$. The isometry $\sigma$ and the set
+$\{\rho_1,\dots,\rho_k\}$ depend only on $g$ and $C$.
 \end{theorem}
 
 We call such data a \emph{word of $g$ along its axis}, $\sigma$ its \emph{core}, the $\rho_j$ its
-\emph{letters}, and we put $\Gamma=\{\sigma^i\rho_j:\ i\in\Z,\ 1\le j\le k\}$. All the elements of $\Gamma$ are
+\emph{letters}, and we put $\Gamma=\{\sigma^i\rho_j:\ i\in\Z,\ 1\le j\le k\}$; by the last assertion of the
+theorem, $\Gamma$ depends only on $g$ and on the chamber $C$. All the elements of $\Gamma$ are
 roots of walls of $C$, negative on $C$, so two distinct elements of $\Gamma$ have a product $\le0$. We make
 $\Gamma$ a graph by joining $\gamma\ne\gamma'$ when $\ip\gamma{\gamma'}\ne0$. The proof of
 Theorem~\ref{thm:fold} is the argument of McMullen for loops in the fundamental chamber of a Coxeter group
@@ -157,9 +160,10 @@ We say that a letter is \emph{fat} if $D_1\ge3$ and \emph{thin} otherwise. In a 
 orthogonal to all the others ($D_1=0$), or to all but one ($D_1=1$), or the orbit is a union of cycles or of
 pairs with product $-2$ ($D_1=2$).
 
-\subsection*{The known pairs} For each of the $576$ pairs $(P,2)$ with $\tau\le1.3$ we computed a word of $U$
-along its axis, with a complete certificate that $\sigma$ preserves the chamber (Sections \ref{sec:data},
-\ref{sec:verification}). The ranks go from $8$ to $47$ and the number of letters from $1$ to $21$.
+\subsection*{The known pairs} For each of the $576$ pairs $(P,2)$ with $203/200\le\tau\le13/10$ we computed the
+core and the letters of a word of $U$ along its axis, with certificates obtained by complete enumerations
+(Sections \ref{sec:data}, \ref{sec:verification}). The ranks go from $8$ to $47$ and the number of letters from
+$1$ to $21$.
 
 \begin{center}
 \begin{tabular}{l|c|cc|cccccc}
@@ -239,6 +243,9 @@ and for every subset $I$ of $\{1,\dots,n\}$, the products being taken in increas
 \begin{equation}\label{eq:subword}
 \Bigl(\prod_{i\in I}s_{r_i}\Bigr)g=\Bigl(\prod_{j\notin I}s_{\rho_j}\Bigr)\sigma .
 \end{equation}
+If the path crosses no mirror more than once (for instance if it is a geodesic segment), then $n$ is the number
+of the mirrors which separate $C$ from $gC$, and the set $\{\rho_1,\dots,\rho_n\}$ depends only on $g$ and $C$,
+not on the path.
 \end{lemma}
 \begin{proof}
 Let $C_0=C,C_1,\dots,C_n$ be the chambers met by the path. Crossing the wall $H_{r_j}$ of $C_{j-1}$ leads to
@@ -249,6 +256,16 @@ $g=g_n^{-1}\sigma=s_{\rho_1}\cdots s_{\rho_n}\sigma$. For \eqref{eq:subword}, le
 $I$. Then $s_{r_i}=(s_{\rho_1}\cdots s_{\rho_{i-1}})\,s_{\rho_i}\,(s_{\rho_{i-1}}\cdots s_{\rho_1})$, so
 $s_{r_i}\,s_{\rho_1}\cdots s_{\rho_n}$ is the same word without the letter $s_{\rho_i}$; the letters of index
 less than $i$ are unchanged, and we proceed with the next element of $I$.
+
+For the last assertion, $\sigma$ is the element of $\operatorname{Stab}(C)$ in the coset $Wg$, and
+$w=g\sigma^{-1}=s_{\rho_1}\cdots s_{\rho_n}$ is the element of $W$ with $wC=gC$; both depend only on $g$ and $C$
+by (F1). A path in general position which crosses no mirror more than once crosses exactly the mirrors which
+separate its end points, that is, those which separate $C$ from $wC$. On the other hand, a word of length $m$
+for $w$ in the reflections in the walls of $C$ gives a chain of $m+1$ chambers from $C$ to $wC$, two
+consecutive chambers being separated by one mirror only, so $m$ is at least the number of the mirrors which
+separate $C$ from $wC$. Hence the word $s_{\rho_1}\cdots s_{\rho_n}$ is reduced in the Coxeter system of (F3).
+All the reduced words of an element of a Coxeter group have the same set of letters, because one passes from
+one to another by braid relations \cite[\S8.1]{Humphreys}.
 \end{proof}
 
 \section{Folding}\label{sec:fold}
@@ -273,13 +290,18 @@ The points outside the mirrors are dense and $L$ can be taken as close to $d(y,h
 \end{proof}
 
 \begin{proof}[Proof of Theorem \ref{thm:fold}]
-Let $a$ be a point of the axis of $g$ and let $K$ be a compact neighbourhood of the segment from $a$ to $ga$.
-Let $y_i\to a$ be points outside the mirrors, and for each $i$ a path in general position from $y_i$ to $gy_i$,
-inside $K$, made of at most two geodesic segments, of length $L_i\to d(a,ga)=\ell(g)$. Each of the finitely
-many mirrors which meet $K$ is crossed at most twice, and finitely many chambers meet a neighbourhood of $a$.
-So the data $(C;r_1,\dots,r_n)$ of Lemma~\ref{lem:word} take finitely many values; we keep a value
-$(C;r_1,\dots,r_k)$ which occurs for infinitely many $i$, with its letters $\rho_j$ and its $\sigma$. The closure
-of $C$ contains $a$.
+Let $a$ be a point of the axis of $g$ in the closure of $C$, and let $K$ be a compact neighbourhood of the
+segment from $a$ to $ga$. Let $y_i\to a$ be points of $C$. For each $i$ there is a path in general position from
+$y_i$ to $gy_i$, inside $K$ for large $i$, which crosses no mirror more than once, of length
+$L_i\to d(a,ga)=\ell(g)$. Indeed, let $q$ be a point of the geodesic segment from $y_i$ to $gy_i$ which lies on
+no mirror, and $m$ a point close to $q$, in the chamber of $q$. For almost every $m$ the two geodesic segments
+from $y_i$ to $m$ and from $m$ to $gy_i$ do not meet the intersection of two mirrors, so they form a path in
+general position. A mirror crossed by both segments would separate $m$, hence $q$, from $y_i$ and from $gy_i$;
+this is impossible for a point of the segment from $y_i$ to $gy_i$. Only finitely many mirrors meet $K$. So the
+data $(r_1,\dots,r_n)$ of Lemma~\ref{lem:word} take finitely many values; we keep a value $(r_1,\dots,r_k)$
+which occurs for infinitely many $i$, with its letters $\rho_j$ and its $\sigma$. By Lemma~\ref{lem:word}, $k$ is
+the number of the mirrors which separate $C$ from $gC$, and $\sigma$ and the set of the letters depend only on
+$g$ and $C$.
 
 Let $n\ge1$ and consider, for such an $i$, the path from $y_i$ to $g^ny_i$ obtained by putting end to end the
 images of the path by $1,g,\dots,g^{n-1}$. It is in general position, of length $nL_i$, and crosses successively
@@ -523,21 +545,29 @@ $-\sum\psi_b(n)\ge3$.
 $(\varphi(i-j))_{0\le i,j<r}$ in the basis $U^iv_0$, where $1+\sum\varphi(n)x^n=(1-x)S_1(x)/S_2(x)$, and $U$ is
 the companion matrix of $S_2$ without its factors $z-1$. The isotropic eigenvectors $u_\pm$ are computed with
 $70$ digits; the axis is $x(t)=e^tu_++e^{-t}u_-$. We take $y_0=x(t_0)+\eta w$ with a fixed $t_0$, a random
-vector $w$ and $\eta=10^{-9}$. The roots whose mirror separates $y_0$ from $Uy_0$ are among the vectors $v$ of
-$\Lambda$ with $M_x(v)\le2\cosh d(y_0,Uy_0)$, $x$ the middle of the segment (the programs take the
-corresponding point of the axis and add $10^{-3}$ to the bound); these are listed completely (reduction of the
-form and enumeration), and ordered along the segment. Lemma~\ref{lem:word} then gives
-$\sigma$ and the letters. That $\sigma$ preserves the chamber of $y_0$ is certified by a second complete
-enumeration: no root separates $y_0$ from $\sigma y_0$. The table of the introduction and the following facts
-were obtained in this way.
+vector $w$ and $\eta=10^{-9}$, and we let $C$ be the chamber of $y_0$. The roots whose mirror separates $y_0$
+from $Uy_0$ are among the vectors $v$ of $\Lambda$ with $M_x(v)\le2\cosh d(y_0,Uy_0)$, $x$ the middle of the
+segment; these are listed completely (reduction of the form and enumeration, with $10^{-3}$ added to the
+bound), and ordered along the segment, which meets their mirrors at distinct points. Lemma~\ref{lem:word},
+applied to this segment, gives $\sigma$ and the letters. Three certificates are obtained by further complete
+enumerations: no root separates $y_0$ from $\sigma y_0$, so that $\sigma$ preserves $C$; the list of the roots
+separating $y_0$ from $Uy_0$ is the same when the enumeration is centred at the middle of the segment and at
+the corresponding point of the axis (the second is what \texttt{views\_words.py} does, the first is done by
+\texttt{views\_axis\_check.py}); and no root separates $x(t_0)$ from
+$y_0$, so that $x(t_0)$ belongs to the closure of $C$. By Theorem~\ref{thm:fold}, $U$ then has a word along its
+axis with this chamber $C$, and its core and its set of letters are those of the computed word. So the core,
+the set $\Gamma$, the orbits and the twist given below are those of a word of $U$ along its axis; the sub-words
+are those of the computed word. The table of the introduction and the following facts were obtained in this
+way.
 
 \begin{itemize}
-\item The identity $U=s_{\rho_1}\cdots s_{\rho_k}\sigma$ holds exactly (integer matrices), the certificate
-holds, and the products inside $\Gamma$ are $\le0$, in the $576$ cases. The smallest products are $-1$ for
+\item The identity $U=s_{\rho_1}\cdots s_{\rho_k}\sigma$ holds exactly (integer matrices), the certificates
+hold, and the products inside $\Gamma$ are $\le0$, in the $576$ cases. The smallest products are $-1$ for
 $358$ pairs, $-2$ for $62$, between $-3$ and $-10$ for $108$ (among the $528$ with $\Gamma$ finite).
-\item Numbers of letters: $k=1$ for $283$ pairs, $2$ for $93$, $3$ for $36$, $4$ for $24$, and $5\le k\le21$
-for the $140$ others. For $8$ pairs some mirrors contain the axis; then $k$ depends on the side on which
-$y_0$ is taken, the other data do not.
+\item Numbers of letters (first run): $k=1$ for $283$ pairs, $2$ for $93$, $3$ for $36$, $4$ for $24$, and
+$5\le k\le21$ for the $140$ others. For $8$ pairs some mirrors contain the axis ($65$ mirrors in all); then the chamber $C$
+depends on the side on which $y_0$ is taken. In the two runs $k$ differs for $4$ of these pairs, the other data
+do not.
 \item Folding: for the $543$ pairs with $k\le12$, all the $2^k$ sub-words were formed ($147\,978$ isometries);
 none has a spectral radius larger than $\tau$; $1062$ of them are hyperbolic, and the spectral radius of each
 of these is one of the $41$ Salem numbers of \cite{SalemExp3}, each of the $41$ occurring.
@@ -586,6 +616,9 @@ identities between isometries are checked on integer matrices.
 \item \texttt{views\_words.py}: the word, the certificate, the orbits, all the sub-words for $k\le12$. It was run
 twice, with different $t_0$, $\eta$ and $w$: the order of $\sigma$, the orbits with their $D_1$, the set
 $\Gamma$ and $\alpha(\Gamma)$ agree for the $576$ pairs.
+\item \texttt{views\_axis\_check.py}, for both runs: the list of the roots separating $y_0$ from $Uy_0$ is
+complete; the segment meets their mirrors at distinct points; no root separates $x(t_0)$ from $y_0$. The
+distance from $x(t_0)$ to $y_0$ is at most $10^{-7}$ in the first run and $2\cdot10^{-6}$ in the second.
 \item \texttt{views\_hyperbolic\_part.py}: components of $\Gamma$, twist, $\alpha(\Gamma_h)$, the inequality
 $\tau^d\ge\beta(\Gamma_h)$. \texttt{views\_subwords\_check.py}: the spectral radii of the hyperbolic sub-words
 against the list of \cite{SalemExp3}. \texttt{views\_scan.py}: the roots met by the axis and the pair seen from
@@ -625,7 +658,13 @@ number tends to $1$.
 
 \subsection*{Acknowledgements} The computations and the writing were carried out with the assistance of an AI
 system (Claude, Anthropic), under my direction; I take responsibility for the content. The work has not been
-refereed. Code, data and logs: \url{\thisrepo}; this preprint: \thisdoi.
+refereed. Code, data and logs: \url{\thisrepo}; this preprint, all versions: \thisdoi.
+
+\subsection*{Versions} Version 1: 18 December 2026 (doi:10.5281/zenodo.25377801). Version 2, the same day:
+Theorem~\ref{thm:fold} is stated for every chamber whose closure meets the axis, with the last assertions of
+Theorem~\ref{thm:fold} and Lemma~\ref{lem:word}; Section~\ref{sec:data} says exactly what is computed, with two
+more certificates (\texttt{views\_axis\_check.py}); the $576$ pairs are described as those with
+$203/200\le\tau\le13/10$. The other statements and all the numbers are unchanged.
 
 \begin{thebibliography}{99}
 \bibitem{BN} A. E. Brouwer and A. Neumaier, \emph{The graphs with spectral radius between $2$ and

@@ -5,11 +5,11 @@ type: software
 authors:
   - family-names: Salem
     given-names: Timothy Alec
-doi: 10.5281/zenodo.25377801
-url: "https://doi.org/10.5281/zenodo.25377801"
+doi: 10.5281/zenodo.25377800
+url: "https://doi.org/10.5281/zenodo.25377800"
 repository-code: "https://github.com/elezior/salem-twist"
 license: Apache-2.0
-version: "1"
+version: "2"
 date-released: 2026-12-18
 keywords:
   - Salem numbers
@@ -29,6 +29,6 @@ preferred-citation:
   month: 12
   publisher:
     name: Zenodo
-  doi: 10.5281/zenodo.25377801
-  url: "https://doi.org/10.5281/zenodo.25377801"
+  doi: 10.5281/zenodo.25377800
+  url: "https://doi.org/10.5281/zenodo.25377800"
   notes: "Preprint"
