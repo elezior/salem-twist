@@ -5,7 +5,8 @@ type: software
 authors:
   - family-names: Salem
     given-names: Timothy Alec
-url: "https://github.com/elezior/salem-twist"
+doi: 10.5281/zenodo.25377801
+url: "https://doi.org/10.5281/zenodo.25377801"
 repository-code: "https://github.com/elezior/salem-twist"
 license: Apache-2.0
 version: "1"
@@ -26,5 +27,8 @@ preferred-citation:
   title: "Salem's construction with exponent two: reflections and the twist of a pair"
   year: 2026
   month: 12
-  url: "https://github.com/elezior/salem-twist"
-  notes: "Preprint, 18 December 2026"
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25377801
+  url: "https://doi.org/10.5281/zenodo.25377801"
+  notes: "Preprint"

@@ -1,6 +1,6 @@
 # Salem's construction with exponent two: reflections and the twist of a pair
 
-Preprint of 18 December 2026, **not refereed**. This repository: https://github.com/elezior/salem-twist .
+Preprint of 18 December 2026, **not refereed**. Paper: https://doi.org/10.5281/zenodo.25377801 . This repository: https://github.com/elezior/salem-twist .
 
 Author: Timothy Alec Salem (independent researcher). Written with the assistance of an AI system (Claude,
 Anthropic), under the author's direction.
