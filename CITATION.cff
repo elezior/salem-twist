@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint below."
+title: "Salem's construction with exponent two: reflections and the twist of a pair. Paper, programs and logs"
+type: software
+authors:
+  - family-names: Salem
+    given-names: Timothy Alec
+url: "https://github.com/elezior/salem-twist"
+repository-code: "https://github.com/elezior/salem-twist"
+license: Apache-2.0
+version: "1"
+date-released: 2026-12-18
+keywords:
+  - Salem numbers
+  - Pisot numbers
+  - Salem's construction
+  - Lehmer's problem
+  - Lorentzian lattices
+  - reflection groups
+  - Coxeter groups
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: Salem
+      given-names: Timothy Alec
+  title: "Salem's construction with exponent two: reflections and the twist of a pair"
+  year: 2026
+  month: 12
+  url: "https://github.com/elezior/salem-twist"
+  notes: "Preprint, 18 December 2026"

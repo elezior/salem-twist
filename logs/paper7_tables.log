@@ -1,0 +1,58 @@
+﻿pairs: 576  ranks: 8 to 47
+types: {'A': 440, 'B': 126, 'C': 10}
+checks: word identity 576  certificate 576  products <= 0 576
+sub-words: pairs with k <= 12: 543  sub-words: 147978  with radius > tau: 0
+number of letters k: [(1, 283), (2, 93), (3, 36), (4, 24), (5, 6), (6, 22), (7, 13), (8, 5), (9, 9), (10, 22), (11, 4), (12, 26), (13, 7), (14, 11), (15, 1), (16, 13), (21, 1)]
+roots met by the axis per period (views_scan): [(1, 283), (2, 93), (3, 36), (4, 25), (5, 6), (6, 22), (7, 13), (8, 5), (9, 9), (10, 23), (11, 4), (12, 27), (13, 7), (14, 11), (15, 2), (16, 10)]
+own root among them: 576
+pairs with a mirror containing the axis: 8
+
+TABLE 1: core and twist by type
+ type A : pairs 440  core of finite order 440  infinite 0  twist 1: 40  2: 62  3-10: 64  11-32: 142  >=33: 132  max 90
+        fat letter: 268  own view without positive coefficient: 275
+        twist >= 33: with a fat letter 132 of 132
+        infinite order: own view without positive coefficient 0 of 0
+ type B : pairs 126  core of finite order 78  infinite 48  twist 1: 1  2: 14  3-10: 42  11-32: 21  >=33: 0  max 18
+        fat letter: 51  own view without positive coefficient: 66
+        twist >= 33: with a fat letter 0 of 0
+        infinite order: own view without positive coefficient 48 of 48
+ type C : pairs 10  core of finite order 10  infinite 0  twist 1: 3  2: 3  3-10: 2  11-32: 2  >=33: 0  max 24
+        fat letter: 2  own view without positive coefficient: 0
+        twist >= 33: with a fat letter 0 of 0
+        infinite order: own view without positive coefficient 0 of 0
+
+TABLE 1b: bins of the twist, by type (1, 2, 3-10, 11-18, 19-32, >=33)
+ type A [40, 62, 64, 51, 91, 132]
+ type B [1, 14, 42, 21, 0, 0]
+ type C [3, 3, 2, 1, 1, 0]
+ coverage: {'twist<=18': 304, 'twist<=32': 396, 'fat letter, core of finite order': 273, 'type B without positive coefficient': 66, '(i) or (ii) or (iii)': 576, '(i) only (not ii, not iii)': 238, 'twist<=18 or fat': 528}
+ pairs with core of finite order, twist >= 19, no fat letter: 0
+ components of Gamma > 1: 0  d_h < d: 0
+ tau^d >= beta(Gamma_h): failures 0  equalities 46
+ beta(Gamma_h) >= (203/200)^d for all: True  smallest ratio log beta / (d log(203/200)): 7.546
+ products <= -3 inside Gamma_h: 108  = -2 at least: 62  simple graphs: 358
+ smallest alpha(Gamma_h) with twist >= 3 and simple edges: 2.074313
+ thin words: 255  their twists: [(1, 44), (2, 79), (3, 6), (4, 9), (5, 4), (6, 29), (7, 12), (8, 30), (10, 14), (12, 22), (15, 6)]
+
+TABLE 2: minimal configurations (no proper sub-word hyperbolic), pairs with k <= 12
+ minimal: 422  by k: [(1, 283), (2, 56), (3, 19), (4, 13), (5, 3), (6, 18), (7, 9), (8, 5), (9, 1), (10, 15)]  by type: {'A': 325, 'B': 97}
+ not minimal: 121  distinct Salem numbers among minimal: 37 of 41
+ minimal with k >= 2 and a fat letter: 0
+ minimal with k >= 2: letters in distinct orbits: 139 of 139
+ Lehmer's number, minimal configurations (k, twist, orbits (size, D1), alpha): count
+    (1, 12, ((12, 3),), 3.0) 1
+    (1, 24, ((24, 6),), 6.0) 1
+    (1, 28, ((28, 7),), 7.0) 1
+    (1, 29, ((29, 8),), 8.0) 1
+    (1, 36, ((36, 10),), 10.0) 1
+    (1, 42, ((42, 20),), 20.0) 1
+    (1, None, ((0, -9),), None) 1
+    (10, 1, ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)), 2.006594) 6
+    (2, 10, ((10, 1), (10, 2)), 2.618034) 2
+    (2, 12, ((6, 0), (12, 2)), 2.732051) 1
+    (2, 8, ((8, 0), (8, 2)), 2.414214) 2
+    (3, 6, ((6, 0), (6, 0), (6, 0)), 2.236068) 1
+ largest twist among minimal configurations with k >= 2: 15  minimal with k >= 2 and core of infinite order: 0
+
+second run: pairs with different (twist, alpha, orbits, size of Gamma): 0  with a different number of letters: 4
+numerical constants: (203/200)^32 = 1.61032  golden ratio = 1.61803  Lehmer^(1/10) = 1.016368  Lehmer^(1/2) = 1.084565

@@ -1,0 +1,5 @@
+﻿PART 1  pairs: 165  failures: {'termwise': 0, 'total': 0, 'identity': 0, 'tau': 0, 'cycle': 0}  largest error in the defect identity: 9.85878045867139e-14
+        cycle bases: 31  smallest tau^q' among them: 3.5837
+        thin pairs certified above 1.015 by criterion Z': 143 of 149
+PART 2  polynomials checked: 102  skipped (large root systems): 63  mismatches: 0
+COMPARISON CHECKS PASSED

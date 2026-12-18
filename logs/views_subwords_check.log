@@ -1,0 +1,4 @@
+﻿Salem numbers in the list (all exponents >= 2): 41
+pairs with at most 12 letters: 543  sub-words tested: 147978  seconds: 33
+hyperbolic sub-words: 1062  whose spectral radius is in the list: 1062  not in the list: 0
+distinct Salem numbers met among sub-words: 41 of 41

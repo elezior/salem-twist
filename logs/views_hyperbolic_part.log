@@ -1,0 +1,8 @@
+﻿pairs with sigma_0 of finite order: 528  seconds: 22
+tau^(d_h) >= beta(Gamma_h): failures: 0  equalities: 46
+d_h < d for 0 pairs;  several components for 0 pairs
+d_h distribution: [(1, 44), (2, 79), (3, 6), (4, 9), (5, 4), (6, 29), (7, 12), (8, 31), (10, 17), (11, 2), (12, 29), (13, 4), (14, 3), (15, 10), (16, 12), (18, 13), (19, 4), (20, 13), (21, 7), (22, 6), (24, 20), (25, 1), (26, 4), (28, 12), (29, 4), (30, 19), (32, 2), (33, 2), (34, 6), (36, 17), (38, 5), (39, 2), (40, 10), (42, 16), (45, 1), (46, 8), (48, 5), (50, 2), (51, 1), (52, 5), (54, 5), (56, 2), (58, 6), (60, 14), (62, 1), (66, 6), (68, 1), (69, 1), (70, 1), (78, 9), (84, 4), (90, 2)]
+d_h <= 2: 123   3 <= d_h <= 32: 273   d_h >= 33: 132
+smallest alpha(Gamma_h) among pairs with d_h >= 3 and simple edges: 2.074313  (bound of the classification: 2.058171)
+beta(Gamma_h) >= (203/200)^(d_h) for all: True
+pairs with d_h >= 33: number of letters: [(1, 126), (2, 6)]
